@@ -1,0 +1,65 @@
+<div class="row g-0">
+    <div class="col-md-8 border-end min-vh-100 p-3">
+        <h4 class="fw-bold mb-4 border-bottom pb-2">Home</h4>
+
+        <div class="card border-0 border-bottom rounded-0 pb-3 mb-3">
+            <div class="d-flex">
+                <img src="/images/luffy.jpg" class="rounded-circle me-3" width="50" height="50" onerror="this.src='https://via.placeholder.com/50'">
+                <div class="w-100">
+                    <form id="post-form">
+                        <textarea id="post-textarea" class="form-control border-0 fs-5 p-0 shadow-none" rows="3" placeholder="What is happening, Jon?!" style="resize: none;"></textarea>
+                        <hr class="text-muted">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div class="text-primary fs-5">
+                                <i class="bi bi-image me-3 cursor-pointer"></i>
+                                <i class="bi bi-bar-chart me-3 cursor-pointer"></i>
+                                <i class="bi bi-emoji-smile cursor-pointer"></i>
+                            </div>
+                            <button type="submit" class="btn btn-tweet px-4 py-1-5">Post</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div id="feed-container">
+            </div>
+    </div>
+
+    <div class="col-md-4 p-3 position-sticky top-0" style="height: fit-content;">
+        <div class="mb-4">
+            <div class="input-group bg-light rounded-pill px-3 py-1 border">
+                <span class="input-group-text bg-transparent border-0 text-muted"><i class="bi bi-search"></i></span>
+                <input type="text" class="form-control bg-transparent border-0 shadow-none" placeholder="Search CircleApp">
+            </div>
+        </div>
+
+        <div class="card bg-light border-0 rounded-4 p-3">
+            <h5 class="fw-bold mb-3">Who to follow</h5>
+            
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <div class="d-flex align-items-center">
+                    <img src="https://via.placeholder.com/40" class="rounded-circle me-2" alt="user">
+                    <div>
+                        <h6 class="mb-0 fw-bold small">Roronoa Zoro</h6>
+                        <span class="text-muted small">@mosshead</span>
+                    </div>
+                </div>
+                <button class="btn btn-dark btn-sm rounded-pill px-3 fw-bold">Follow</button>
+            </div>
+
+            <div class="d-flex justify-content-between align-items-center mb-2">
+                <div class="d-flex align-items-center">
+                    <img src="https://via.placeholder.com/40" class="rounded-circle me-2" alt="user">
+                    <div>
+                        <h6 class="mb-0 fw-bold small">Nami Swan</h6>
+                        <span class="text-muted small">@catburglar</span>
+                    </div>
+                </div>
+                <button class="btn btn-dark btn-sm rounded-pill px-3 fw-bold">Follow</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="/js/script.js"></script>
